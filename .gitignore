@@ -1,0 +1,13 @@
+# ESP-IDF
+/build/
+sdkconfig.old
+*.bin
+*.elf
+*.map
+
+# Componentes descargados (se regeneran con idf.py)
+/managed_components/
+
+# Editor
+.vscode/
+.devcontainer/

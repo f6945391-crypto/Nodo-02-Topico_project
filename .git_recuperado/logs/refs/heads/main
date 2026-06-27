@@ -1,0 +1,3 @@
+0000000000000000000000000000000000000000 86130d8943e07eca6f39b9e884844f5d2bb52481 franc004 <franco.tapia@utec.edu.pe> 1781425850 -0500	commit (initial): Nodo 02: firmware INA219 + BME680 + DOCUMENTACION
+86130d8943e07eca6f39b9e884844f5d2bb52481 86130d8943e07eca6f39b9e884844f5d2bb52481 franc004 <franco.tapia@utec.edu.pe> 1781425869 -0500	Branch: renamed refs/heads/master to refs/heads/main
+86130d8943e07eca6f39b9e884844f5d2bb52481 fb0b8d1d0b90769658137e505f3400a0415917af franc004 <franco.tapia@utec.edu.pe> 1781470814 -0500	commit: feat:BME680 integradom fix doble envio ESP-NOW (un Tx por ciclo) , docs
